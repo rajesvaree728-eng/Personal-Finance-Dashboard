@@ -1,0 +1,79 @@
+
+.transaction-form-card {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid #e8eaf0;
+  border-radius: 14px;
+  margin-bottom: 25px;
+}
+
+.transaction-form-card h2 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 21px;
+}
+
+.transaction-form-card > p {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.transaction-form-card form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #5145e5;
+  box-shadow: 0 0 0 3px #5145e51a;
+}
+
+.add-transaction-btn {
+  grid-column: 1 / -1;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #5145e5;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-transaction-btn:hover {
+  background: #4338ca;
+}
+
+@media (max-width: 600px) {
+  .transaction-form-card form {
+    grid-template-columns: 1fr;
+  }
+}

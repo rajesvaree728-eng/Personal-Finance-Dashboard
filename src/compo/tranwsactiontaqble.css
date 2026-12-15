@@ -1,0 +1,95 @@
+.transaction-container {
+  background: white;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  margin-top: 25px;
+}
+
+.transaction-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.transaction-header h3 {
+  margin: 0;
+  color: #1e293b;
+}
+
+.transaction-header p {
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.view-all-btn {
+  background: #eef2ff;
+  color: #4f46e5;
+  border: none;
+  padding: 9px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  min-width: 600px;
+}
+
+.transaction-table th,
+.transaction-table td {
+  padding: 15px 12px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+.transaction-table th {
+  color: #64748b;
+  font-weight: 600;
+  background: #f8fafc;
+}
+
+.income-amount {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.expense-amount {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.transaction-type {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.transaction-type.income {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.transaction-type.expense {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.empty-message {
+  text-align: center;
+  color: #64748b;
+  padding: 30px !important;
+}
